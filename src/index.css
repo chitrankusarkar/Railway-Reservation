@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ .btn-primary {
+  @apply w-full px-4 py-2 rounded-xl bg-slate-900 text-white font-medium transition-all duration-200;
+}
+.btn-primary:hover {
+  @apply bg-black shadow-md scale-[1.02];
+}
+.btn-primary:disabled {
+  @apply opacity-60 cursor-not-allowed shadow-none scale-100;
+}
+
+.spinner {
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  border-top: 3px solid white;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
